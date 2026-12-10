@@ -558,11 +558,12 @@
         },
         "filelock": {
             "hashes": [
-                "sha256:301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e",
-                "sha256:c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d"
+                "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1",
+                "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"
             ],
+            "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==4.2.4"
+            "version": "==4.3.0"
         },
         "findpython": {
             "hashes": [
@@ -1364,12 +1365,12 @@
         },
         "soupsieve": {
             "hashes": [
-                "sha256:5e7494bfce90e06676cfb4c5c2cf22243e98e5cf24646bb1ecdda46d318550a0",
-                "sha256:ccd6470b256394ac44b08b86fd94b30a17d335a5335c8a3d15565f7b03d3c8cf"
+                "sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef",
+                "sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
             ],
             "index": "pypi",
             "markers": "python_full_version >= '3.11.5'",
-            "version": "==4.0"
+            "version": "==4.1.4"
         },
         "sphinx": {
             "hashes": [
@@ -2285,12 +2286,12 @@
         },
         "semver": {
             "hashes": [
-                "sha256:3d0612c1d1e7fd52371329f466b0de4a84ffb57fc082b546b9d90657ce77b835",
-                "sha256:87c113ec65f76e40fa471cce41041382cecf8516240d97e0d8b29d866a0557d1"
+                "sha256:0758c6e930eaa92d1fa6522cdfaed9f1d7d960e969e690a9438bbcf87fbe8cde",
+                "sha256:51f2a9e3d7104549ee62a6e8951a9bcec81d4b9b99b4525b268ce2d42f137278"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==3.1.3"
+            "version": "==3.2.1"
         },
         "six": {
             "hashes": [
